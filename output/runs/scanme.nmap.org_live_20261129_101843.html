@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>PassiveRecon Report - scanme.nmap.org</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 28px; color: #1f2937; line-height: 1.5; }
+  h1 { color: #1e3a8a; margin-bottom: 4px; }
+  h2 { color: #1e40af; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-top: 24px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+  th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+  th { background: #1e3a8a; color: #fff; }
+  tr:nth-child(even) { background: #f8fafc; }
+</style></head><body>
+<h1>PassiveRecon Toolkit — Báo cáo Tổng hợp</h1>
+<p><strong>Mục tiêu:</strong> scanme.nmap.org | <strong>Thời gian:</strong> 2026-11-29T03:18:43.169114+00:00 | <strong>JSON gốc:</strong> scanme.nmap.org_live_20261129_101843.json</p>
+
+<h2>1. Trạng thái thực thi các module</h2>
+<ul>
+  <li><strong>Thành công (ok):</strong> whois, dns, crtsh, shodan, censys, ipinfo, apivoid, dorks</li>
+  <li><strong>Bỏ qua (skipped):</strong> Không có</li>
+  <li><strong>Lỗi (error):</strong> Không có</li>
+</ul>
+
+<h2>2. Thông tin đăng ký, DNS &amp; Vị trí IP</h2>
+<ul>
+  <li><strong>Registrar (WHOIS):</strong> DYNADOT LLC</li>
+  <li><strong>Bản ghi DNS:</strong> {&#x27;A&#x27;: [&#x27;45.33.32.156&#x27;], &#x27;AAAA&#x27;: [&#x27;2600:3c01::f03c:91ff:fe18:bb2f&#x27;], &#x27;NS&#x27;: [], &#x27;MX&#x27;: [], &#x27;TXT&#x27;: [], &#x27;CNAME&#x27;: [], &#x27;SOA&#x27;: []}</li>
+  <li><strong>Vị trí / ASN (IPinfo):</strong> Fremont, US — AS63949 Akamai Connected Cloud</li>
+  <li><strong>Subdomain tìm thấy (crt.sh):</strong> 0</li>
+</ul>
+<ul><li>Không có</li></ul>
+
+<h2>3. Thông tin Host (Shodan &amp; Censys)</h2>
+<table><tr><th>IP</th><th>Tổ chức / ASN</th><th>Vị trí</th><th>Cổng mở</th><th>Nguồn</th></tr><tr><td>45.33.32.156</td><td>Linode (AS63949)</td><td>Fremont, United States</td><td>22, 80, 123, 9929</td><td><strong>Shodan, Censys</strong></td></tr></table>
+
+<h2>4. Cổng &amp; Dịch vụ lộ ra ngoài đã gộp (Shodan + Censys)</h2>
+<table><tr><th>IP</th><th>Cổng</th><th>Dịch vụ / Banner</th><th>Nguồn đối chiếu</th></tr><tr><td>45.33.32.156</td><td>22/tcp</td><td>OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13</td><td><strong>Shodan, Censys</strong></td></tr>
+<tr><td>45.33.32.156</td><td>80/tcp</td><td>Apache httpd 2.4.7</td><td><strong>Shodan, Censys</strong></td></tr>
+<tr><td>45.33.32.156</td><td>123/udp</td><td>ntpd 3</td><td><strong>Shodan, Censys</strong></td></tr>
+<tr><td>45.33.32.156</td><td>9929/tcp</td><td>auto</td><td><strong>Shodan, Censys</strong></td></tr></table>
+
+<h2>5. Cờ cảnh báo tự động (3)</h2>
+<ul><li>Observed unverified sensitive service record on 45.33.32.156:22/tcp (SSH) via Shodan, Censys</li>
+<li>45.33.32.156 has 138 unverified CVE(s) reported in Shodan: CVE-2006-20001, CVE-2007-4723, CVE-2009-0796, CVE-2009-2299, CVE-2011-1176</li>
+<li>Dorks data is DEMO (synthetic), not real search results</li></ul>
+</body></html>

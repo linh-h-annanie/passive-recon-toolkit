@@ -61,15 +61,19 @@ def merge_shodan_censys(shodan_result, censys_result):
         for svc in data.get("services") or []:
             ip = svc.get("ip")
             port = svc.get("port")
-            if not ip or port is None:
+            if not ip or port is None or isinstance(port, bool):
+                continue
+            try:
+                port_num = int(port)
+            except (TypeError, ValueError):
                 continue
             transport = str(svc.get("transport", "tcp")).lower()
-            key = (ip, int(port), transport)
+            key = (ip, port_num, transport)
 
             if key not in merged_map:
                 merged_map[key] = {
                     "ip": ip,
-                    "port": int(port),
+                    "port": port_num,
                     "transport": transport,
                     "service": svc.get("service") or "unknown",
                     "product": svc.get("product"),
@@ -110,7 +114,7 @@ def merge_shodan_censys(shodan_result, censys_result):
 
         if item["port"] in RISKY_PORTS:
             warnings.append(
-                f"Exposed sensitive service on {item['ip']}:{item['port']}/{item['transport']} "
+                f"Observed unverified sensitive service record on {item['ip']}:{item['port']}/{item['transport']} "
                 f"({RISKY_PORTS[item['port']]}) via {', '.join(item['sources'])}"
             )
 
@@ -119,7 +123,7 @@ def merge_shodan_censys(shodan_result, censys_result):
         h = hosts_map[ip]
         vulns = sorted(h["vulns"])
         if vulns:
-            warnings.append(f"{ip} has {len(vulns)} known CVE(s) in Shodan: {', '.join(vulns[:5])}")
+            warnings.append(f"{ip} has {len(vulns)} unverified CVE(s) reported in Shodan: {', '.join(vulns[:5])}")
         merged_hosts.append({
             "ip": ip,
             "org": h["org"],

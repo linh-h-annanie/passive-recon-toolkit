@@ -106,7 +106,7 @@ def run(args):
         results = [r for r in results if r["module"] in wanted]
         return merge_all(target, results, mode="demo", observed_at=observed_at)
 
-    config = {"dorks_mode": "disabled" if args.dorks == "off" else args.dorks}
+    config = {"dorks_mode": "disabled" if args.dorks == "off" else args.dorks, "crtsh_timeout": (5, 20), "crtsh_attempts": 2}
     results = []
     for name in wanted:
         print(f"[*] {name} ...", end=" ", flush=True)

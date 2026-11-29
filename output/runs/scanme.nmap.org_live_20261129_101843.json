@@ -1,0 +1,625 @@
+{
+  "target": "scanme.nmap.org",
+  "mode": "live",
+  "generated_at": "2026-11-29T03:18:43.169114+00:00",
+  "summary": {
+    "ok": [
+      "whois",
+      "dns",
+      "crtsh",
+      "shodan",
+      "censys",
+      "ipinfo",
+      "apivoid",
+      "dorks"
+    ],
+    "skipped": [],
+    "error": []
+  },
+  "modules": {
+    "whois": {
+      "domain_name": [
+        "nmap.org"
+      ],
+      "registrar": "DYNADOT LLC",
+      "creation_date": "1999-01-18T05:00:00+00:00",
+      "expiration_date": "2032-01-18T05:00:00+00:00",
+      "days_to_expiry": 1876,
+      "name_servers": [
+        "ns1.linode.com",
+        "ns2.linode.com",
+        "ns3.linode.com",
+        "ns4.linode.com",
+        "ns5.linode.com"
+      ],
+      "status": [
+        "clienttransferprohibited"
+      ],
+      "dnssec": "unsigned",
+      "org": "Super Privacy Service LTD c/o Dynadot",
+      "country": "US",
+      "emails_masked": [
+        "a***@dynadot.com"
+      ]
+    },
+    "dns": {
+      "records": {
+        "A": [
+          "45.33.32.156"
+        ],
+        "AAAA": [
+          "2600:3c01::f03c:91ff:fe18:bb2f"
+        ],
+        "NS": [],
+        "MX": [],
+        "TXT": [],
+        "CNAME": [],
+        "SOA": []
+      },
+      "ips": [
+        "45.33.32.156"
+      ],
+      "reverse": {
+        "45.33.32.156": null
+      },
+      "notes": []
+    },
+    "crtsh": {
+      "subdomains": [],
+      "certificates": [],
+      "total_certificates": 0,
+      "valid_certificates": 0,
+      "expired_certificates": 0,
+      "duplicates_removed": 0,
+      "expiring_within_30_days": [],
+      "notes": []
+    },
+    "shodan": {
+      "ips_queried": [
+        "45.33.32.156"
+      ],
+      "hosts": [
+        {
+          "ip": "45.33.32.156",
+          "org": "Linode",
+          "isp": "Akamai Connected Cloud",
+          "asn": "AS63949",
+          "country": "United States",
+          "city": "Fremont",
+          "os": null,
+          "hostnames": [
+            "scanme.nmap.org"
+          ],
+          "ports": [
+            22,
+            80,
+            123,
+            9929
+          ],
+          "vulns": [
+            "CVE-2006-20001",
+            "CVE-2007-4723",
+            "CVE-2009-0796",
+            "CVE-2009-2299",
+            "CVE-2011-1176",
+            "CVE-2011-2688",
+            "CVE-2012-3526",
+            "CVE-2012-4001",
+            "CVE-2012-4360",
+            "CVE-2013-0941",
+            "CVE-2013-0942",
+            "CVE-2013-2765",
+            "CVE-2013-4365",
+            "CVE-2013-5704",
+            "CVE-2013-6438",
+            "CVE-2014-0098",
+            "CVE-2014-0117",
+            "CVE-2014-0118",
+            "CVE-2014-0226",
+            "CVE-2014-0231",
+            "CVE-2014-3523",
+            "CVE-2014-3581",
+            "CVE-2014-8109",
+            "CVE-2015-0228",
+            "CVE-2015-3183",
+            "CVE-2015-3184",
+            "CVE-2015-3185",
+            "CVE-2016-0736",
+            "CVE-2016-2161",
+            "CVE-2016-4975",
+            "CVE-2016-5387",
+            "CVE-2016-8612",
+            "CVE-2016-8743",
+            "CVE-2017-15710",
+            "CVE-2017-15715",
+            "CVE-2017-3167",
+            "CVE-2017-7679",
+            "CVE-2017-9788",
+            "CVE-2017-9798",
+            "CVE-2018-1283",
+            "CVE-2018-1301",
+            "CVE-2018-1302",
+            "CVE-2018-1303",
+            "CVE-2018-1312",
+            "CVE-2018-17199",
+            "CVE-2019-0217",
+            "CVE-2019-0220",
+            "CVE-2019-10092",
+            "CVE-2019-10098",
+            "CVE-2019-17567",
+            "CVE-2020-11985",
+            "CVE-2020-13938",
+            "CVE-2020-1927",
+            "CVE-2020-1934",
+            "CVE-2020-35452",
+            "CVE-2021-26690",
+            "CVE-2021-26691",
+            "CVE-2021-32785",
+            "CVE-2021-32786",
+            "CVE-2021-32791",
+            "CVE-2021-32792",
+            "CVE-2021-34798",
+            "CVE-2021-39275",
+            "CVE-2021-40438",
+            "CVE-2021-44224",
+            "CVE-2021-44790",
+            "CVE-2022-22719",
+            "CVE-2022-22720",
+            "CVE-2022-22721",
+            "CVE-2022-23943",
+            "CVE-2022-26377",
+            "CVE-2022-28330",
+            "CVE-2022-28614",
+            "CVE-2022-28615",
+            "CVE-2022-29404",
+            "CVE-2022-30556",
+            "CVE-2022-31813",
+            "CVE-2022-36760",
+            "CVE-2022-37436",
+            "CVE-2023-25690",
+            "CVE-2023-31122",
+            "CVE-2023-38709",
+            "CVE-2024-24795",
+            "CVE-2024-38472",
+            "CVE-2024-38473",
+            "CVE-2024-38474",
+            "CVE-2024-38475",
+            "CVE-2024-38476",
+            "CVE-2024-38477",
+            "CVE-2024-39573",
+            "CVE-2024-40898",
+            "CVE-2024-42516",
+            "CVE-2024-43204",
+            "CVE-2024-43394",
+            "CVE-2024-47252",
+            "CVE-2025-49812",
+            "CVE-2025-58098",
+            "CVE-2025-59775",
+            "CVE-2025-65082",
+            "CVE-2025-66200",
+            "CVE-2026-24072",
+            "CVE-2026-28780",
+            "CVE-2026-29167",
+            "CVE-2026-29169",
+            "CVE-2026-29170",
+            "CVE-2026-33006",
+            "CVE-2026-33007",
+            "CVE-2026-33523",
+            "CVE-2026-33857",
+            "CVE-2026-34032",
+            "CVE-2026-34059",
+            "CVE-2026-34355",
+            "CVE-2026-34356",
+            "CVE-2026-42356",
+            "CVE-2026-42528",
+            "CVE-2026-42535",
+            "CVE-2026-42536",
+            "CVE-2026-43951",
+            "CVE-2026-44119",
+            "CVE-2026-44185",
+            "CVE-2026-44186",
+            "CVE-2026-44631",
+            "CVE-2026-46729",
+            "CVE-2026-48005",
+            "CVE-2026-56153",
+            "CVE-2026-56154",
+            "CVE-2026-56449",
+            "CVE-2026-57941",
+            "CVE-2026-58415",
+            "CVE-2026-59685",
+            "CVE-2026-59797",
+            "CVE-2026-63045",
+            "CVE-2026-63292",
+            "CVE-2026-63686",
+            "CVE-2026-73636",
+            "CVE-2026-73637",
+            "CVE-2026-79768",
+            "CVE-2026-93546"
+          ]
+        }
+      ],
+      "services": [
+        {
+          "ip": "45.33.32.156",
+          "port": 22,
+          "transport": "tcp",
+          "service": "OpenSSH",
+          "product": "OpenSSH",
+          "version": "6.6.1p1 Ubuntu 2ubuntu2.13",
+          "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13\nKey type: ssh-rsa\nKey: AAAAB3NzaC1yc2EAAAADAQABAAABAQC6afooTZ9mVUGFNEhkMoRR1Btzu64XXwElhCsHw/zVlIx/\nHXylNbb9+11dm2VgJQ21pxkWDs+L6+EbYyDnvRURTrMTgHL0xseB0EkNq",
+          "source": "Shodan"
+        },
+        {
+          "ip": "45.33.32.156",
+          "port": 80,
+          "transport": "tcp",
+          "service": "Apache httpd",
+          "product": "Apache httpd",
+          "version": "2.4.7",
+          "banner": "HTTP/1.1 200 OK Date: Mon, 23 Nov 2026 21:00:11 GMT Server: Apache/2.4.7 (Ubuntu) Accept-Ranges: bytes Vary: Accept-Encoding Transfer-Encoding: chunked Content-Type: text/html",
+          "source": "Shodan"
+        },
+        {
+          "ip": "45.33.32.156",
+          "port": 123,
+          "transport": "udp",
+          "service": "ntpd",
+          "product": "ntpd",
+          "version": "3",
+          "banner": "NTP\nprotocolversion: 3\nstratum: 3\nleap: 0\nprecision: -23\nrootdelay: 0.135101318359\nrootdisp: 0.0956878662109\nrefid: 1283253834\nreftime: 4004844069.47\npoll: 3",
+          "source": "Shodan"
+        },
+        {
+          "ip": "45.33.32.156",
+          "port": 9929,
+          "transport": "tcp",
+          "service": "auto",
+          "product": null,
+          "version": null,
+          "banner": "\\x01\\x01\\x00\\x18*\\x10\\x98\\xf1k\\x02\\xd6\\xf4\\x00\\x00\\x00\\x00\\x07\\x0cD\\xca\\xfe\\x06H\\xd4\\x7f%\\x87(\\x88\\x0fH\\xe4\\xc7\\xcc\\xa5\\xa3%\\xbe\\x03.\\x94O\\xdbS\\x92\\x07g)\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x0",
+          "source": "Shodan"
+        }
+      ],
+      "total_services": 4,
+      "notes": [
+        "Resolved scanme.nmap.org -> 45.33.32.156"
+      ]
+    },
+    "censys": {
+      "ips_queried": [
+        "45.33.32.156"
+      ],
+      "hosts": [
+        {
+          "ip": "45.33.32.156",
+          "org": "AKAMAI-LINODE-AP - Akamai Connected Cloud",
+          "isp": "AKAMAI-LINODE-AP - Akamai Connected Cloud",
+          "asn": "AS63949",
+          "country": "United States",
+          "city": "Fremont",
+          "os": "linux",
+          "hostnames": [
+            "apartmentbuild.com",
+            "apartmentbuild.eu",
+            "findmybackpack.com",
+            "nmap.scanme.org",
+            "painel.icurtidas.com",
+            "realgaminglux.buzz",
+            "scanme.nmap.org",
+            "scanme.org"
+          ],
+          "ports": [
+            22,
+            80,
+            123,
+            9929
+          ],
+          "vulns": []
+        }
+      ],
+      "services": [
+        {
+          "ip": "45.33.32.156",
+          "port": 22,
+          "transport": "tcp",
+          "service": "SSH",
+          "product": null,
+          "version": null,
+          "banner": "",
+          "source": "Censys"
+        },
+        {
+          "ip": "45.33.32.156",
+          "port": 80,
+          "transport": "tcp",
+          "service": "HTTP",
+          "product": null,
+          "version": null,
+          "banner": "",
+          "source": "Censys"
+        },
+        {
+          "ip": "45.33.32.156",
+          "port": 123,
+          "transport": "udp",
+          "service": "NTP",
+          "product": null,
+          "version": null,
+          "banner": "",
+          "source": "Censys"
+        },
+        {
+          "ip": "45.33.32.156",
+          "port": 9929,
+          "transport": "tcp",
+          "service": "UNKNOWN",
+          "product": null,
+          "version": null,
+          "banner": "",
+          "source": "Censys"
+        }
+      ],
+      "total_services": 4,
+      "notes": [
+        "Resolved scanme.nmap.org -> 45.33.32.156"
+      ]
+    },
+    "ipinfo": {
+      "ip": "45.33.32.156",
+      "hostname": "scanme.nmap.org",
+      "city": "Fremont",
+      "region": "California",
+      "country": "US",
+      "loc": "37.5483,-121.9886",
+      "org": "AS63949 Akamai Connected Cloud",
+      "postal": "94536",
+      "timezone": "America/Los_Angeles",
+      "reason": "success"
+    },
+    "apivoid": {
+      "ip": "45.33.32.156",
+      "risk_score": 40,
+      "risk_score_note": "risk_score is computed by APIVoid; its method has not been verified by the team",
+      "is_vpn": false,
+      "is_proxy": false,
+      "is_tor": false,
+      "is_hosting": true,
+      "detections": 1,
+      "engines_count": 78,
+      "asn": "AS63949",
+      "org": "Akamai Technologies, Inc.",
+      "reason": "success"
+    },
+    "dorks": {
+      "target": "scanme.nmap.org",
+      "backend": "pagodo",
+      "mode": "demo",
+      "queries": [
+        {
+          "query": "site:scanme.nmap.org filetype:pdf \"guide\"",
+          "status": "ok",
+          "urls": [
+            "https://scanme.nmap.org/demo-public-guide.pdf"
+          ]
+        },
+        {
+          "query": "site:scanme.nmap.org intitle:\"documentation\"",
+          "status": "ok",
+          "urls": []
+        },
+        {
+          "query": "site:scanme.nmap.org \"public documentation\"",
+          "status": "ok",
+          "urls": []
+        }
+      ],
+      "urls": [
+        "https://scanme.nmap.org/demo-public-guide.pdf"
+      ],
+      "notes": [
+        "DỮ LIỆU DEMO TỰ TẠO; không gọi Google, không phải bằng chứng online"
+      ]
+    }
+  },
+  "network": {
+    "services": [
+      {
+        "ip": "45.33.32.156",
+        "port": 22,
+        "transport": "tcp",
+        "service": "OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13",
+        "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13\nKey type: ssh-rsa\nKey: AAAAB3NzaC1yc2EAAAADAQABAAABAQC6afooTZ9mVUGFNEhkMoRR1Btzu64XXwElhCsHw/zVlIx/\nHXylNbb9+11dm2VgJQ21pxkWDs+L6+EbYyDnvRURTrMTgHL0xseB0EkNq",
+        "source": "Shodan, Censys"
+      },
+      {
+        "ip": "45.33.32.156",
+        "port": 80,
+        "transport": "tcp",
+        "service": "Apache httpd 2.4.7",
+        "banner": "HTTP/1.1 200 OK Date: Mon, 23 Nov 2026 21:00:11 GMT Server: Apache/2.4.7 (Ubuntu) Accept-Ranges: bytes Vary: Accept-Encoding Transfer-Encoding: chunked Content-Type: text/html",
+        "source": "Shodan, Censys"
+      },
+      {
+        "ip": "45.33.32.156",
+        "port": 123,
+        "transport": "udp",
+        "service": "ntpd 3",
+        "banner": "NTP\nprotocolversion: 3\nstratum: 3\nleap: 0\nprecision: -23\nrootdelay: 0.135101318359\nrootdisp: 0.0956878662109\nrefid: 1283253834\nreftime: 4004844069.47\npoll: 3",
+        "source": "Shodan, Censys"
+      },
+      {
+        "ip": "45.33.32.156",
+        "port": 9929,
+        "transport": "tcp",
+        "service": "auto",
+        "banner": "\\x01\\x01\\x00\\x18*\\x10\\x98\\xf1k\\x02\\xd6\\xf4\\x00\\x00\\x00\\x00\\x07\\x0cD\\xca\\xfe\\x06H\\xd4\\x7f%\\x87(\\x88\\x0fH\\xe4\\xc7\\xcc\\xa5\\xa3%\\xbe\\x03.\\x94O\\xdbS\\x92\\x07g)\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x0",
+        "source": "Shodan, Censys"
+      }
+    ],
+    "hosts": [
+      {
+        "ip": "45.33.32.156",
+        "org": "Linode",
+        "asn": "AS63949",
+        "country": "United States",
+        "city": "Fremont",
+        "ports": [
+          22,
+          80,
+          123,
+          9929
+        ],
+        "vulns": [
+          "CVE-2006-20001",
+          "CVE-2007-4723",
+          "CVE-2009-0796",
+          "CVE-2009-2299",
+          "CVE-2011-1176",
+          "CVE-2011-2688",
+          "CVE-2012-3526",
+          "CVE-2012-4001",
+          "CVE-2012-4360",
+          "CVE-2013-0941",
+          "CVE-2013-0942",
+          "CVE-2013-2765",
+          "CVE-2013-4365",
+          "CVE-2013-5704",
+          "CVE-2013-6438",
+          "CVE-2014-0098",
+          "CVE-2014-0117",
+          "CVE-2014-0118",
+          "CVE-2014-0226",
+          "CVE-2014-0231",
+          "CVE-2014-3523",
+          "CVE-2014-3581",
+          "CVE-2014-8109",
+          "CVE-2015-0228",
+          "CVE-2015-3183",
+          "CVE-2015-3184",
+          "CVE-2015-3185",
+          "CVE-2016-0736",
+          "CVE-2016-2161",
+          "CVE-2016-4975",
+          "CVE-2016-5387",
+          "CVE-2016-8612",
+          "CVE-2016-8743",
+          "CVE-2017-15710",
+          "CVE-2017-15715",
+          "CVE-2017-3167",
+          "CVE-2017-7679",
+          "CVE-2017-9788",
+          "CVE-2017-9798",
+          "CVE-2018-1283",
+          "CVE-2018-1301",
+          "CVE-2018-1302",
+          "CVE-2018-1303",
+          "CVE-2018-1312",
+          "CVE-2018-17199",
+          "CVE-2019-0217",
+          "CVE-2019-0220",
+          "CVE-2019-10092",
+          "CVE-2019-10098",
+          "CVE-2019-17567",
+          "CVE-2020-11985",
+          "CVE-2020-13938",
+          "CVE-2020-1927",
+          "CVE-2020-1934",
+          "CVE-2020-35452",
+          "CVE-2021-26690",
+          "CVE-2021-26691",
+          "CVE-2021-32785",
+          "CVE-2021-32786",
+          "CVE-2021-32791",
+          "CVE-2021-32792",
+          "CVE-2021-34798",
+          "CVE-2021-39275",
+          "CVE-2021-40438",
+          "CVE-2021-44224",
+          "CVE-2021-44790",
+          "CVE-2022-22719",
+          "CVE-2022-22720",
+          "CVE-2022-22721",
+          "CVE-2022-23943",
+          "CVE-2022-26377",
+          "CVE-2022-28330",
+          "CVE-2022-28614",
+          "CVE-2022-28615",
+          "CVE-2022-29404",
+          "CVE-2022-30556",
+          "CVE-2022-31813",
+          "CVE-2022-36760",
+          "CVE-2022-37436",
+          "CVE-2023-25690",
+          "CVE-2023-31122",
+          "CVE-2023-38709",
+          "CVE-2024-24795",
+          "CVE-2024-38472",
+          "CVE-2024-38473",
+          "CVE-2024-38474",
+          "CVE-2024-38475",
+          "CVE-2024-38476",
+          "CVE-2024-38477",
+          "CVE-2024-39573",
+          "CVE-2024-40898",
+          "CVE-2024-42516",
+          "CVE-2024-43204",
+          "CVE-2024-43394",
+          "CVE-2024-47252",
+          "CVE-2025-49812",
+          "CVE-2025-58098",
+          "CVE-2025-59775",
+          "CVE-2025-65082",
+          "CVE-2025-66200",
+          "CVE-2026-24072",
+          "CVE-2026-28780",
+          "CVE-2026-29167",
+          "CVE-2026-29169",
+          "CVE-2026-29170",
+          "CVE-2026-33006",
+          "CVE-2026-33007",
+          "CVE-2026-33523",
+          "CVE-2026-33857",
+          "CVE-2026-34032",
+          "CVE-2026-34059",
+          "CVE-2026-34355",
+          "CVE-2026-34356",
+          "CVE-2026-42356",
+          "CVE-2026-42528",
+          "CVE-2026-42535",
+          "CVE-2026-42536",
+          "CVE-2026-43951",
+          "CVE-2026-44119",
+          "CVE-2026-44185",
+          "CVE-2026-44186",
+          "CVE-2026-44631",
+          "CVE-2026-46729",
+          "CVE-2026-48005",
+          "CVE-2026-56153",
+          "CVE-2026-56154",
+          "CVE-2026-56449",
+          "CVE-2026-57941",
+          "CVE-2026-58415",
+          "CVE-2026-59685",
+          "CVE-2026-59797",
+          "CVE-2026-63045",
+          "CVE-2026-63292",
+          "CVE-2026-63686",
+          "CVE-2026-73636",
+          "CVE-2026-73637",
+          "CVE-2026-79768",
+          "CVE-2026-93546"
+        ],
+        "source": "Shodan, Censys"
+      }
+    ],
+    "warnings": [
+      "Observed unverified sensitive service record on 45.33.32.156:22/tcp (SSH) via Shodan, Censys",
+      "45.33.32.156 has 138 unverified CVE(s) reported in Shodan: CVE-2006-20001, CVE-2007-4723, CVE-2009-0796, CVE-2009-2299, CVE-2011-1176"
+    ]
+  },
+  "warnings": [
+    "Observed unverified sensitive service record on 45.33.32.156:22/tcp (SSH) via Shodan, Censys",
+    "45.33.32.156 has 138 unverified CVE(s) reported in Shodan: CVE-2006-20001, CVE-2007-4723, CVE-2009-0796, CVE-2009-2299, CVE-2011-1176",
+    "Dorks data is DEMO (synthetic), not real search results"
+  ]
+}
