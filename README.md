@@ -41,9 +41,9 @@ Nguyên tắc trinh sát bị động của nhóm:
 
 ---
 
-## Quickstart (Windows CMD / PowerShell)
+## Hướng dẫn nhanh (Windows CMD / PowerShell)
 
-Yêu cầu: `git` và Python. Nhóm đã kiểm thử trên **Python 3.12**; các bản 3.10 trở lên chưa kiểm thử.
+Yêu cầu: `git` và Python. Nhóm đã kiểm thử trên **Python 3.12**.
 
 | Bước | Giai đoạn | Việc cần làm / Câu lệnh | |
 |-|-|-|-|
